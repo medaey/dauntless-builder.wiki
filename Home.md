@@ -6,8 +6,9 @@ tous ça dans des fichiers `.yml` aller y jeter un coup d'oeil, la syntaxe est s
 ### /data/misc.yml
 
 Ce fichier indique sous quelle version de Dauntless le dauntless-builder a était fait.
+![](https://i.ibb.co/FHNDVbg/image.png)
 
-Il faudra le mettre à jour régulièrement en fonction de l’avancement du jeu et des votre projet.
+N'oublier pas de mettre à jour ce fichier régulièrement en fonction de l’avancement du jeu et de votre projet.
 
 ### /.map/names.json
 Tout les objets sont organiser pas id dans le fichier `.map/names.json`, l'ordre va servir a générer le "hachage" des url.
