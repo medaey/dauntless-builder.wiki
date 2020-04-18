@@ -1,7 +1,7 @@
 
 ### /data
-Ce dossier contient tout les armes,cellules,perk,lanternes,etc...
-tous ça dans des fichiers `.yml` aller y jeter un coup d'oeil, la syntaxe est simple à comprendre.
+Ce dossier contient toutes les armes,cellules,perk,lanternes,etc...
+le tous dans des fichiers `.yml` aller y jeter un coup d'oeil, la syntaxe est simple à comprendre.
 
 ### /data/misc.yml
 
