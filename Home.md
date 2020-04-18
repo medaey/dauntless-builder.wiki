@@ -4,9 +4,8 @@ Ce dossier contient toutes les armes,cellules,perk,lanternes,etc...
 le tous dans des fichiers `.yml`, la syntaxe est simple à comprendre allez donc voir ;)
 
 ### /data/misc.yml
-
-Ce fichier indique sous quelle version de Dauntless le dauntless-builder a été fait.
-![](https://i.ibb.co/FHNDVbg/image.png)
+Ce fichier indique sous quelle version de Dauntless le dauntless-builder a été fait,
+il est indiquée dans le footer.
 
 N'oubliez pas de mettre à jour ce fichier régulièrement en fonction de l’avancement du jeu et de votre projet.
 
