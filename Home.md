@@ -12,7 +12,7 @@ N'oubliez pas de mettre à jour ce fichier régulièrement en fonction de l’av
 
 ### /.map/names.json
 Tous les objets sont organiser pas id dans le fichier `.map/names.json`, l'ordre va servir a générer le "hachage" des url.
-![](https://i.ibb.co/FHNDVbg/image.png)
+![](https://i.ibb.co/PMmRJ4r/image.png)
 
 Ce fichier peut être consulté via le [web](https://dauntless-builder.fr/map/names.json) en ajoutant `/map/names.json` a la fin de l'url.
 
