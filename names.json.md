@@ -1,5 +1,5 @@
 
-### .map/names.json
+### Tout les objets ranger par ID
 
 Tout les objets sont organiser pas id dans le fichier `.map/names.json`, l'ordre va servir a générer le "hachage" des url.
 ![](https://i.ibb.co/PMmRJ4r/image.png)
