@@ -6,7 +6,7 @@ le tous dans des fichiers `.yml`, la syntaxe est simple à comprendre allez donc
 ### /data/misc.yml
 
 Ce fichier indique sous quelle version de Dauntless le dauntless-builder a été fait.
-![](https://i.ibb.co/FHNDVbg/image.png)
+
 
 N'oubliez pas de mettre à jour ce fichier régulièrement en fonction de l’avancement du jeu et de votre projet.
 
